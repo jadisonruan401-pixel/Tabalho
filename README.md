@@ -2,7 +2,6 @@
 
 * **Aluno(a):** [Jadison Ruan Nascimento da paz]
 * **Disciplina:** Introdução às Aplicações Web (IAW) - IFPI
-* **Link do site publicado:** https://[seu-usuario].github.io/trabalho-final-html-css/
 
 ## Descrição do Projeto
 Site dedicado à comidas tradicionais de Teresina (Piauí), apresentando receitas típicas (Maria Isabel, Panelada, Capote ao Molho Pardo, Paçoca de Carne de Sol e Cajuína), ingredientes regionais, glossário de técnicas culinárias e sugestões de cardápios semanais.
